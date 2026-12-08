@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "npt",
+	"version": "${version}",
+	"name": "Notgamers Periodic Table",
+	"description": "A Mod to bring the accurate periodic table to Minecraft!",
+	"authors": [
+		"ItzNotgamers"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/notgamers-periodic-table/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.notgamers.npt.NotgamersPeriodicTable"
+		],
+		"fabric-datagen": [
+			"com.notgamers.npt.NotgamersPeriodicTableDataGenerator"
+		],
+		"client": [
+			"com.notgamers.npt.NotgamersPeriodicTableClient"
+		]
+	},
+	"mixins": [
+		"notgamers-periodic-table.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

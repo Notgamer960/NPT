@@ -1,5 +1,6 @@
 package com.notgamers.npt;
 
+import com.notgamers.npt.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.util.Identifier;
@@ -14,7 +15,7 @@ public class NotgamersPeriodicTable implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-
+		ModItems.registerModItems();
 	}
 
 	public static Identifier id(String path) {

@@ -1,0 +1,29 @@
+package com.notgamers.npt.item;
+
+import com.notgamers.npt.NotgamersPeriodicTable;
+import com.notgamers.npt.block.ModBlocks;
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.minecraft.item.ItemGroup;
+import net.minecraft.item.ItemStack;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
+import net.minecraft.text.Text;
+import net.minecraft.util.Identifier;
+
+public class ModItemsGroups {
+    public static final ItemGroup NPT_Item_Group = Registry.register(Registries.ITEM_GROUP,
+            Identifier.of(NotgamersPeriodicTable.MOD_ID, "npt_items"),
+            FabricItemGroup.builder().icon(() -> new ItemStack(ModItems.Ingot_Lithium))
+                    .displayName(Text.translatable("itemgroup.npt.items"))
+                    .entries((displayContext, entries) -> {
+                        entries.add(ModItems.Ingot_Lithium);
+                        entries.add(ModItems.Raw_Lithium);
+
+                        entries.add(ModBlocks.Ore_Lithium);
+                        entries.add(ModBlocks.Ore_Lithium_Deepslate);
+                    }).build());
+
+    public static void registerItemGroups() {
+        NotgamersPeriodicTable.LOGGER.info("Registering Item Groups for " + NotgamersPeriodicTable.MOD_ID);
+    }
+}

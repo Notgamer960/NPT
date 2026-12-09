@@ -1,4 +1,9 @@
 {
   "item.npt.raw_lithium": "Raw Lithium",
-  "item.npt.ingot_lithium": "Lithium Ingot"
+  "item.npt.ingot_lithium": "Lithium Ingot",
+
+  "block.npt.ore_lithium": "Lithium Ore",
+  "block.npt.ore_lithium_deepslate": "Deepslate Lithium Ore",
+
+  "itemgroup.npt.items": "Notgamers Periodic Table"
 }

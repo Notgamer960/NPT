@@ -8,11 +8,10 @@
 		"ItzNotgamers"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/Notgamer960/NPT"
 	},
 	"license": "MIT",
-	"icon": "assets/notgamers-periodic-table/icon.png",
+	"icon": "assets/npt/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [

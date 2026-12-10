@@ -2,8 +2,16 @@
   "item.npt.raw_lithium": "Raw Lithium",
   "item.npt.ingot_lithium": "Lithium Ingot",
 
+  "item.npt.rod_uranium": "Uranium Rod",
+
   "block.npt.ore_lithium": "Lithium Ore",
   "block.npt.ore_lithium_deepslate": "Deepslate Lithium Ore",
 
-  "itemgroup.npt.items": "Notgamers Periodic Table"
+  "itemgroup.npt.items": "Notgamers Periodic Table",
+
+  "tooltip.npt.rod_uranium1": "A fuel for the §8NUCLEAR REACTOR§r!",
+  "tooltip.npt.rod_uranium2": "Very §2RADIOACTIVE§r to touch or even approach.",
+  "tooltip.npt.rod_uranium.troll": "Eat it, i dare you.",
+
+  "tooltip.npt.notshift": "Hold §6SHIFT§r for more information."
 }

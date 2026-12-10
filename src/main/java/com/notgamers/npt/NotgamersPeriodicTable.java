@@ -22,8 +22,4 @@ public class NotgamersPeriodicTable implements ModInitializer {
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
 	}
-
-	public static Identifier id(String path) {
-		return Identifier.of(MOD_ID, path);
-	}
 }

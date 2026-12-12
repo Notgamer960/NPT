@@ -1,0 +1,5 @@
+// 1.21.1	2026-12-12T19:12:36.9893452	Notgamers Periodic Table/Block Loot Tables
+32206e19e02e0f47c1f0fab219b76a609407b9c2 data\npt\loot_table\blocks\ore_lithium_deepslate.json
+88e5dfbd31d9fad0852e28fb7bef3f836c7fa1cb data\npt\loot_table\blocks\ore_beryllium_deepslate.json
+4e64f423fcf8630da6c84bbae9c05a158cf460c3 data\npt\loot_table\blocks\ore_beryllium.json
+d3ea3b7ff88da37c89f9e632c56adcc3edd2e8d8 data\npt\loot_table\blocks\ore_lithium.json

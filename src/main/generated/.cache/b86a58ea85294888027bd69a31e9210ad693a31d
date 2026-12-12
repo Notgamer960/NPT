@@ -1,0 +1,20 @@
+// 1.21.1	2026-12-12T19:12:36.9873434	Notgamers Periodic Table/Model Definitions
+03b04b108d3a13db5a6c897efeac856925c169f9 assets\npt\blockstates\ore_beryllium.json
+feda72db8c64add0c9b5442fa7ba121c5131a821 assets\npt\models\item\ore_beryllium.json
+e6abc01793665595e917bbbe04825f7400d8fded assets\npt\models\item\raw_lithium.json
+d02d84402402d08fdccad90c6f81afdd0fa8b449 assets\npt\models\block\ore_beryllium.json
+8eccd9caf65af7b719e03c3addbeee53eae35a8c assets\npt\blockstates\ore_lithium.json
+555d8ede3a4a50035d75b39cdefba3a4b46c4a44 assets\npt\models\item\ore_lithium.json
+ebc2429210cc6ee10895ed64986a9fece96af9ee assets\npt\models\item\raw_beryllium.json
+25d1ce9983315099800209ac1efb026f5a27d7ed assets\npt\models\item\ingot_lithium.json
+fb834aa1d37614da8a1ab46368436951f15f3424 assets\npt\blockstates\ore_beryllium_deepslate.json
+971b404e0c4d25013c84a5bafc1a71a989773d11 assets\npt\models\item\ingot_beryllium.json
+e019de15bd7303e6ead36ce055e0d5c3754e32dc assets\npt\models\block\ore_lithium_deepslate.json
+2f560c093f3cded4f92b88c0a09678cb7e3ba6be assets\npt\models\block\ore_beryllium_deepslate.json
+3b89d99849b8dc608af9aaba9c6a64a40024daf6 assets\npt\blockstates\ore_lithium_deepslate.json
+641350ac9f222c365ca71f8e8f68d2efdbc85492 assets\npt\models\item\block_lithium.json
+4a2b9cd7e8c0e9479f2c397219af4e06999e849c assets\npt\models\block\block_lithium.json
+4cb002b3c9651c5227471fe41e9aa37281e2b9d0 assets\npt\models\item\ore_beryllium_deepslate.json
+3c1165480a375c66d0762dd3e27889d39bef5c72 assets\npt\blockstates\block_lithium.json
+6e0ac0d8bc6163866ae0386263830bcca60b7e1f assets\npt\models\block\ore_lithium.json
+7aeffb82a4f50ee2ea7451353f390990c39f5a6e assets\npt\models\item\ore_lithium_deepslate.json

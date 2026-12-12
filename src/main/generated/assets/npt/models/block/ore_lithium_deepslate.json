@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "npt:block/ore_lithium_deepslate"
+  }
+}

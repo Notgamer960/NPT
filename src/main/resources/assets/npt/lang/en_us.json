@@ -1,6 +1,15 @@
 {
   "item.npt.raw_lithium": "Raw Lithium",
   "item.npt.ingot_lithium": "Lithium Ingot",
+
+  "item.npt.raw_scandium": "Raw Scandium",
+  "item.npt.ingot_scandium": "Scandium Ingot",
+  "item.npt.sword_scandium": "Scandium Sword",
+  "item.npt.axe_scandium": "Scandium Axe",
+  "item.npt.pickaxe_scandium": "Scandium Pickaxe",
+  "item.npt.shovel_scandium": "Scandium Shovel",
+  "item.npt.hoe_scandium": "Scandium Hoe",
+
   "item.npt.raw_beryllium": "Raw Beryllium",
   "item.npt.ingot_beryllium": "Beryllium Ingot",
 
@@ -9,6 +18,10 @@
   "block.npt.block_lithium": "Block Of Lithium",
   "block.npt.ore_lithium": "Lithium Ore",
   "block.npt.ore_lithium_deepslate": "Deepslate Lithium Ore",
+
+  "block.npt.ore_scandium": "Scandium Ore",
+  "block.npt.ore_scandium_deepslate": "Deepslate Scandium Ore",
+
   "block.npt.ore_beryllium": "Beryllium Ore",
   "block.npt.ore_beryllium_deepslate": "Deepslate Beryllium Ore",
 

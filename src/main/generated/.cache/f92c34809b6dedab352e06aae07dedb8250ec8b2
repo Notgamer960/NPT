@@ -1,3 +1,5 @@
-// 1.21.1	2026-12-12T19:12:36.9893452	Notgamers Periodic Table/Tags for minecraft:block
-6dfce115f0c3c1601e7e9573420ea6cb9e14d441 data\minecraft\tags\block\mineable\pickaxe.json
-0fe0d5f6dac4c7bf57e57f7710af3b4203209702 data\minecraft\tags\block\needs_stone_tool.json
+// 1.21.1	2026-12-13T02:08:43.154298	Notgamers Periodic Table/Tags for minecraft:block
+ce36a17c9e609a6dcb641de656dd14db1803a400 data\minecraft\tags\block\mineable\pickaxe.json
+14bd8b0d25f1d8346d1662c1fc248663a4978786 data\minecraft\tags\block\needs_iron_tool.json
+32b13946c4cd1f944b029659ccce5fcb2adad4ff data\npt\tags\block\needs_scandium_tool.json
+f03eae5b846a220eae7e783a7772f4d7d5b8ee23 data\minecraft\tags\block\needs_stone_tool.json

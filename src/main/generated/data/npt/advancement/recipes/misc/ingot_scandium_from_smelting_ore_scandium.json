@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ore_scandium": {
+      "conditions": {
+        "items": [
+          {
+            "items": "npt:ore_scandium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "npt:ingot_scandium_from_smelting_ore_scandium"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ore_scandium"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "npt:ingot_scandium_from_smelting_ore_scandium"
+    ]
+  }
+}

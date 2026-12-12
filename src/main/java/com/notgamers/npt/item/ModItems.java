@@ -2,8 +2,7 @@ package com.notgamers.npt.item;
 
 import com.notgamers.npt.NotgamersPeriodicTable;
 import net.minecraft.client.gui.screen.Screen;
-import net.minecraft.item.Item;
-import net.minecraft.item.ItemStack;
+import net.minecraft.item.*;
 import net.minecraft.item.tooltip.TooltipType;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
@@ -14,9 +13,27 @@ import java.util.List;
 
 public class ModItems {
     public static final Item Raw_Lithium = registerItem("raw_lithium", new Item(new Item.Settings()));
-    public static final Item Ingot_Lithium = registerItem("ingot_lithium", new Item(new Item.Settings()));
     public static final Item Raw_Beryllium = registerItem("raw_beryllium", new Item(new Item.Settings()));
+    public static final Item Raw_Scandium = registerItem("raw_scandium", new Item(new Item.Settings()));
+
+    public static final Item Ingot_Lithium = registerItem("ingot_lithium", new Item(new Item.Settings()));
     public static final Item Ingot_Beryllium = registerItem("ingot_beryllium", new Item(new Item.Settings()));
+    public static final Item Ingot_Scandium = registerItem("ingot_scandium", new Item(new Item.Settings()));
+    public static final Item Sword_Scandium = registerItem("sword_scandium",
+            new SwordItem(ModToolMaterials.Scandium, new Item.Settings()
+                    .attributeModifiers(SwordItem.createAttributeModifiers(ModToolMaterials.Scandium, 3, -2.4f))));
+    public static final Item Axe_Scandium = registerItem("axe_scandium",
+            new AxeItem(ModToolMaterials.Scandium, new Item.Settings()
+                    .attributeModifiers(AxeItem.createAttributeModifiers(ModToolMaterials.Scandium, 5, -3.1f))));
+    public static final Item Pickaxe_Scandium = registerItem("pickaxe_scandium",
+            new PickaxeItem(ModToolMaterials.Scandium, new Item.Settings()
+                    .attributeModifiers(PickaxeItem.createAttributeModifiers(ModToolMaterials.Scandium, 1, -2.8f))));
+    public static final Item Shovel_Scandium = registerItem("shovel_scandium",
+            new ShovelItem(ModToolMaterials.Scandium, new Item.Settings()
+                    .attributeModifiers(ShovelItem.createAttributeModifiers(ModToolMaterials.Scandium, 2, -3.0f))));
+public static final Item Hoe_Scandium = registerItem("hoe_scandium",
+            new HoeItem(ModToolMaterials.Scandium, new Item.Settings()
+                    .attributeModifiers(HoeItem.createAttributeModifiers(ModToolMaterials.Scandium, -2.5f, -1.0f))));
 
 
     public static final Item Rod_Uranium = registerItem("rod_uranium", new Item(new Item.Settings().food(ModFoodComponents.Rod_Uranium)) {

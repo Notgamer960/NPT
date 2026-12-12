@@ -26,10 +26,13 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
 
     @Override
     public void generate() {
-
-
+        addDrop(ModBlocks.Block_Lithium);
         addDrop(ModBlocks.Ore_Lithium, multipleOreDrops(ModBlocks.Ore_Lithium, ModItems.Raw_Lithium, 2,4));
         addDrop(ModBlocks.Ore_Lithium_Deepslate, multipleOreDrops(ModBlocks.Ore_Lithium_Deepslate, ModItems.Raw_Lithium, 2,4));
+
+        addDrop(ModBlocks.Ore_Scandium, oreDrops(ModBlocks.Ore_Scandium, ModItems.Raw_Scandium));
+        addDrop(ModBlocks.Ore_Scandium_Deepslate, oreDrops(ModBlocks.Ore_Scandium_Deepslate, ModItems.Raw_Scandium));
+
         addDrop(ModBlocks.Ore_Beryllium, oreDrops(ModBlocks.Ore_Beryllium, ModItems.Raw_Beryllium));
         addDrop(ModBlocks.Ore_Beryllium_Deepslate, oreDrops(ModBlocks.Ore_Beryllium_Deepslate, ModItems.Raw_Beryllium));
     }

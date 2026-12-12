@@ -18,13 +18,27 @@ public class ModItemsGroups {
                     .entries((displayContext, entries) -> {
                         entries.add(ModItems.Ingot_Lithium);
                         entries.add(ModItems.Raw_Lithium);
+
+                        entries.add(ModItems.Raw_Scandium);
+                        entries.add(ModItems.Ingot_Scandium);
+                        entries.add(ModItems.Sword_Scandium);
+                        entries.add(ModItems.Axe_Scandium);
+                        entries.add(ModItems.Pickaxe_Scandium);
+                        entries.add(ModItems.Shovel_Scandium);
+                        entries.add(ModItems.Hoe_Scandium);
+
                         entries.add(ModItems.Raw_Beryllium);
-                        entries.add(ModItems.Ingot_Lithium);
+                        entries.add(ModItems.Ingot_Beryllium);
+
                         entries.add(ModItems.Rod_Uranium);
 
                         entries.add(ModBlocks.Block_Lithium);
                         entries.add(ModBlocks.Ore_Lithium);
                         entries.add(ModBlocks.Ore_Lithium_Deepslate);
+
+                        entries.add(ModBlocks.Ore_Scandium);
+                        entries.add(ModBlocks.Ore_Scandium_Deepslate);
+
                         entries.add(ModBlocks.Ore_Beryllium);
                         entries.add(ModBlocks.Ore_Beryllium_Deepslate);
                     }).build());

@@ -18,6 +18,10 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.Block_Lithium);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.Ore_Lithium);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.Ore_Lithium_Deepslate);
+
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.Ore_Scandium);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.Ore_Scandium_Deepslate);
+
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.Ore_Beryllium);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.Ore_Beryllium_Deepslate);
 
@@ -27,8 +31,17 @@ public class ModModelProvider extends FabricModelProvider {
     public void generateItemModels(ItemModelGenerator itemModelGenerator) {
         itemModelGenerator.register(ModItems.Raw_Lithium, Models.GENERATED);
         itemModelGenerator.register(ModItems.Raw_Beryllium, Models.GENERATED);
+        itemModelGenerator.register(ModItems.Raw_Scandium, Models.GENERATED);
         itemModelGenerator.register(ModItems.Ingot_Lithium, Models.GENERATED);
         itemModelGenerator.register(ModItems.Ingot_Beryllium, Models.GENERATED);
+        itemModelGenerator.register(ModItems.Ingot_Scandium, Models.GENERATED);
+
+
+        itemModelGenerator.register(ModItems.Sword_Scandium, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.Axe_Scandium, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.Pickaxe_Scandium, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.Shovel_Scandium, Models.HANDHELD);
+        itemModelGenerator.register(ModItems.Hoe_Scandium, Models.HANDHELD);
 
     }
 }

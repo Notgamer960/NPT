@@ -1,0 +1,6 @@
+{
+  "fabric:remove": [
+    "#npt:needs_scandium_tool"
+  ],
+  "values": []
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "group": "raw_scandium",
+  "ingredient": {
+    "item": "npt:raw_scandium"
+  },
+  "result": {
+    "id": "npt:ingot_scandium"
+  }
+}

@@ -15,6 +15,9 @@ import java.util.List;
 public class ModItems {
     public static final Item Raw_Lithium = registerItem("raw_lithium", new Item(new Item.Settings()));
     public static final Item Ingot_Lithium = registerItem("ingot_lithium", new Item(new Item.Settings()));
+    public static final Item Raw_Beryllium = registerItem("raw_beryllium", new Item(new Item.Settings()));
+    public static final Item Ingot_Beryllium = registerItem("ingot_beryllium", new Item(new Item.Settings()));
+
 
     public static final Item Rod_Uranium = registerItem("rod_uranium", new Item(new Item.Settings().food(ModFoodComponents.Rod_Uranium)) {
         @Override

@@ -1,11 +1,16 @@
 {
   "item.npt.raw_lithium": "Raw Lithium",
   "item.npt.ingot_lithium": "Lithium Ingot",
+  "item.npt.raw_beryllium": "Raw Beryllium",
+  "item.npt.ingot_beryllium": "Beryllium Ingot",
 
   "item.npt.rod_uranium": "Uranium Rod",
 
+  "block.npt.block_lithium": "Block Of Lithium",
   "block.npt.ore_lithium": "Lithium Ore",
   "block.npt.ore_lithium_deepslate": "Deepslate Lithium Ore",
+  "block.npt.ore_beryllium": "Beryllium Ore",
+  "block.npt.ore_beryllium_deepslate": "Deepslate Beryllium Ore",
 
   "itemgroup.npt.items": "Notgamers Periodic Table",
 

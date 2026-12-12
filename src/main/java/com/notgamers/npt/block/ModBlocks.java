@@ -14,6 +14,12 @@ import net.minecraft.util.math.intprovider.UniformIntProvider;
 
 public class ModBlocks {
 
+    public static final Block Block_Lithium = registerBlock("block_lithium",
+            new Block(AbstractBlock.Settings.create()
+                            .strength(5f, 6f)
+                            .requiresTool()
+                            .sounds(BlockSoundGroup.METAL)));
+
     public static final Block Ore_Lithium = registerBlock("ore_lithium",
             new ExperienceDroppingBlock(UniformIntProvider.create(2,5),
                     AbstractBlock.Settings.create()
@@ -24,9 +30,23 @@ public class ModBlocks {
     public static final Block Ore_Lithium_Deepslate = registerBlock("ore_lithium_deepslate",
             new ExperienceDroppingBlock(UniformIntProvider.create(2,5),
                     AbstractBlock.Settings.create()
-                    .strength(4f, 9f)
+                    .strength(3.5f, 6.5f)
                     .requiresTool()
                     .sounds(BlockSoundGroup.DEEPSLATE)));
+
+    public static final Block Ore_Beryllium_Deepslate = registerBlock("ore_beryllium_deepslate",
+            new ExperienceDroppingBlock(UniformIntProvider.create(2,5),
+                    AbstractBlock.Settings.create()
+                            .strength(5.5f, 6.5f)
+                            .requiresTool()
+                            .sounds(BlockSoundGroup.DEEPSLATE)));
+
+    public static final Block Ore_Beryllium = registerBlock("ore_beryllium",
+            new ExperienceDroppingBlock(UniformIntProvider.create(2,5),
+                    AbstractBlock.Settings.create()
+                            .strength(4f, 6f)
+                            .requiresTool()
+                            .sounds(BlockSoundGroup.STONE)));
 
 
     private static Block registerBlock(String name, Block block) {

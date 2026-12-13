@@ -21,19 +21,24 @@ public class ModItems {
     public static final Item Ingot_Scandium = registerItem("ingot_scandium", new Item(new Item.Settings()));
     public static final Item Sword_Scandium = registerItem("sword_scandium",
             new SwordItem(ModToolMaterials.Scandium, new Item.Settings()
-                    .attributeModifiers(SwordItem.createAttributeModifiers(ModToolMaterials.Scandium, 3, -2.4f))));
+                    .fireproof()
+                    .attributeModifiers(SwordItem.createAttributeModifiers(ModToolMaterials.Scandium, 3, -1.4f))));
     public static final Item Axe_Scandium = registerItem("axe_scandium",
             new AxeItem(ModToolMaterials.Scandium, new Item.Settings()
-                    .attributeModifiers(AxeItem.createAttributeModifiers(ModToolMaterials.Scandium, 5, -3.1f))));
+                    .fireproof()
+                    .attributeModifiers(AxeItem.createAttributeModifiers(ModToolMaterials.Scandium, 5, -2.1f))));
     public static final Item Pickaxe_Scandium = registerItem("pickaxe_scandium",
             new PickaxeItem(ModToolMaterials.Scandium, new Item.Settings()
-                    .attributeModifiers(PickaxeItem.createAttributeModifiers(ModToolMaterials.Scandium, 1, -2.8f))));
+                    .fireproof()
+                    .attributeModifiers(PickaxeItem.createAttributeModifiers(ModToolMaterials.Scandium, 1, -1.8f))));
     public static final Item Shovel_Scandium = registerItem("shovel_scandium",
             new ShovelItem(ModToolMaterials.Scandium, new Item.Settings()
-                    .attributeModifiers(ShovelItem.createAttributeModifiers(ModToolMaterials.Scandium, 2, -3.0f))));
+                    .fireproof()
+                    .attributeModifiers(ShovelItem.createAttributeModifiers(ModToolMaterials.Scandium, 2, -2.0f))));
 public static final Item Hoe_Scandium = registerItem("hoe_scandium",
             new HoeItem(ModToolMaterials.Scandium, new Item.Settings()
-                    .attributeModifiers(HoeItem.createAttributeModifiers(ModToolMaterials.Scandium, -2.5f, -1.0f))));
+                    .fireproof()
+                    .attributeModifiers(HoeItem.createAttributeModifiers(ModToolMaterials.Scandium, -2.5f, -0.1f))));
 
 
     public static final Item Rod_Uranium = registerItem("rod_uranium", new Item(new Item.Settings().food(ModFoodComponents.Rod_Uranium)) {

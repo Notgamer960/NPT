@@ -4,18 +4,16 @@ import com.google.common.base.Suppliers;
 import com.notgamers.npt.util.ModTags;
 import net.minecraft.block.Block;
 import net.minecraft.item.ItemConvertible;
-import net.minecraft.item.Items;
 import net.minecraft.item.ToolMaterial;
 import net.minecraft.recipe.Ingredient;
-import net.minecraft.registry.tag.BlockTags;
-import net.minecraft.registry.tag.ItemTags;
+
 import net.minecraft.registry.tag.TagKey;
 
 import java.util.Objects;
 import java.util.function.Supplier;
 
 public enum ModToolMaterials implements ToolMaterial {
-    Scandium(ModTags.Blocks.Incorrect_For_Scandium_Tool, 650, 7.5F, 2.5F, 12, () -> Ingredient.ofItems(new ItemConvertible[]{ModItems.Ingot_Scandium}));
+    Scandium(ModTags.Blocks.Incorrect_For_Scandium_Tool, 1760, 11.5F, 3.5F, 22, () -> Ingredient.ofItems(new ItemConvertible[]{ModItems.Ingot_Scandium}));
 
     private final TagKey<Block> inverseTag;
     private final int itemDurability;

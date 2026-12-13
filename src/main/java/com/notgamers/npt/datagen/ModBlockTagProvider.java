@@ -30,16 +30,17 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(ModBlocks.Ore_Lithium)
                 .add(ModBlocks.Ore_Lithium_Deepslate)
 
-                .add(ModBlocks.Ore_Scandium)
-                .add(ModBlocks.Ore_Scandium_Deepslate)
-
                 .add(ModBlocks.Ore_Beryllium)
                 .add(ModBlocks.Ore_Beryllium_Deepslate);
 
-        getOrCreateTagBuilder(ModTags.Blocks.Needs_Scandium_Tool)
-                .addTag(BlockTags.NEEDS_IRON_TOOL);
+        getOrCreateTagBuilder(BlockTags.NEEDS_DIAMOND_TOOL)
+                .add(ModBlocks.Ore_Scandium)
+                .add(ModBlocks.Ore_Scandium_Deepslate);
 
-        getOrCreateTagBuilder(BlockTags.NEEDS_IRON_TOOL)
+        getOrCreateTagBuilder(ModTags.Blocks.Needs_Scandium_Tool)
+                .addTag(BlockTags.NEEDS_DIAMOND_TOOL);
+
+        getOrCreateTagBuilder(BlockTags.NEEDS_DIAMOND_TOOL)
                 .removeTag(ModTags.Blocks.Needs_Scandium_Tool);
     }
 }

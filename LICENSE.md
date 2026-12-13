@@ -3,7 +3,8 @@
 All Rights Reserved Copyright (c) 2026 ItzNotgamers
 
 This license applies to any files under the following directories:
--.NPT/src/main/resources/assets/
+
+-NPT/src/main/resources/assets/
 
 ## Code License (MIT)
 All other files are licensed under the MIT License:

@@ -1,17 +1,49 @@
 {
+  "item.npt.hydrogen": "Hydrogen",
+
+  "item.npt.helium": "Helium",
+
   "item.npt.raw_lithium": "Raw Lithium",
   "item.npt.ingot_lithium": "Lithium Ingot",
 
-  "item.npt.raw_scandium": "Raw Scandium",
-  "item.npt.ingot_scandium": "Scandium Ingot",
-  "item.npt.sword_scandium": "Scandium Sword",
-  "item.npt.axe_scandium": "Scandium Axe",
-  "item.npt.pickaxe_scandium": "Scandium Pickaxe",
-  "item.npt.shovel_scandium": "Scandium Shovel",
-  "item.npt.hoe_scandium": "Scandium Hoe",
-
   "item.npt.raw_beryllium": "Raw Beryllium",
   "item.npt.ingot_beryllium": "Beryllium Ingot",
+
+  "item.npt.raw_boron": "Raw Boron",
+  "item.npt.ingot_boron": "Boron Ingot",
+
+  "item.npt.carbon": "Carbon",
+
+  "item.npt.nitrogen": "Nitrogen",
+
+  "item.npt.oxygen": "Oxygen",
+
+  "item.npt.fluorine": "Fluorine",
+
+  "item.npt.neon": "Neon",
+
+  "item.npt.raw_sodium": "Raw Sodium",
+  "item.npt.ingot_sodium": "Sodium Ingot",
+
+  "item.npt.raw_magnesium": "Raw Magnesium",
+  "item.npt.ingot_magnesium": "Magnesium Ingot",
+
+  "item.npt.raw_aluminium": "Raw Aluminium",
+  "item.npt.ingot_aluminium": "Aluminium Ingot",
+
+  "item.npt.raw_silicon": "Raw Silicon",
+  "item.npt.ingot_silicon": "Silicon Ingot",
+
+  "item.npt.phosphorus": "Phosphorus",
+
+  "item.npt.sulfur": "Sulfur",
+
+  "item.npt.chlorine": "Chlorine",
+
+  "item.npt.argon": "Argon",
+
+  "item.npt.raw_scandium": "Raw Scandium",
+  "item.npt.ingot_scandium": "Scandium Ingot",
 
   "item.npt.rod_uranium": "Uranium Rod",
 
@@ -19,13 +51,20 @@
   "block.npt.ore_lithium": "Lithium Ore",
   "block.npt.ore_lithium_deepslate": "Deepslate Lithium Ore",
 
-  "block.npt.ore_scandium": "Scandium Ore",
-  "block.npt.ore_scandium_deepslate": "Deepslate Scandium Ore",
-
   "block.npt.ore_beryllium": "Beryllium Ore",
   "block.npt.ore_beryllium_deepslate": "Deepslate Beryllium Ore",
 
-  "itemgroup.npt.items": "Notgamers Periodic Table",
+  "block.npt.ore_scandium": "Scandium Ore",
+  "block.npt.ore_scandium_deepslate": "Deepslate Scandium Ore",
+
+  "item.npt.sword_scandium": "Scandium Sword",
+  "item.npt.axe_scandium": "Scandium Axe",
+  "item.npt.pickaxe_scandium": "Scandium Pickaxe",
+  "item.npt.shovel_scandium": "Scandium Shovel",
+  "item.npt.hoe_scandium": "Scandium Hoe",
+
+  "itemgroup.npt.items": "Notgamers Periodic Table Items",
+  "itemgroup.npt.tools": "Notgamers Periodic Table Tools",
 
   "tooltip.npt.rod_uranium1": "A fuel for the §8NUCLEAR REACTOR§r!",
   "tooltip.npt.rod_uranium2": "Very §2RADIOACTIVE§r to touch or even approach.",

@@ -12,13 +12,46 @@ import net.minecraft.util.Identifier;
 import java.util.List;
 
 public class ModItems {
+    public static final Item Hydrogen = registerItem("hydrogen", new Item(new Item.Settings()));
+
+    public static final Item Helium = registerItem("helium", new Item(new Item.Settings()));
+
+    public static final Item Carbon = registerItem("carbon", new Item(new Item.Settings()));
+
+    public static final Item Nitrogen = registerItem("nitrogen", new Item(new Item.Settings()));
+
+    public static final Item Oxygen = registerItem("oxygen", new Item(new Item.Settings()));
+
+    public static final Item Fluorine = registerItem("fluorine", new Item(new Item.Settings()));
+
+    public static final Item Neon = registerItem("neon", new Item(new Item.Settings()));
+
+    public static final Item Phosphorus = registerItem("phosphorus", new Item(new Item.Settings()));
+
+    public static final Item Sulfur = registerItem("sulfur", new Item(new Item.Settings()));
+
+    public static final Item Chlorine = registerItem("chlorine", new Item(new Item.Settings()));
+
+    public static final Item Argon = registerItem("argon", new Item(new Item.Settings()));
+
     public static final Item Raw_Lithium = registerItem("raw_lithium", new Item(new Item.Settings()));
     public static final Item Raw_Beryllium = registerItem("raw_beryllium", new Item(new Item.Settings()));
+    public static final Item Raw_Boron = registerItem("raw_boron", new Item(new Item.Settings()));
+    public static final Item Raw_Sodium = registerItem("raw_sodium", new Item(new Item.Settings()));
+    public static final Item Raw_Magnesium = registerItem("raw_magnesium", new Item(new Item.Settings()));
+    public static final Item Raw_Aluminium = registerItem("raw_aluminium", new Item(new Item.Settings()));
+    public static final Item Raw_Silicon = registerItem("raw_silicon", new Item(new Item.Settings()));
     public static final Item Raw_Scandium = registerItem("raw_scandium", new Item(new Item.Settings()));
 
     public static final Item Ingot_Lithium = registerItem("ingot_lithium", new Item(new Item.Settings()));
     public static final Item Ingot_Beryllium = registerItem("ingot_beryllium", new Item(new Item.Settings()));
+    public static final Item Ingot_Boron = registerItem("ingot_boron", new Item(new Item.Settings()));
+    public static final Item Ingot_Sodium = registerItem("ingot_sodium", new Item(new Item.Settings()));
+    public static final Item Ingot_Magnesium = registerItem("ingot_magnesium", new Item(new Item.Settings()));
+    public static final Item Ingot_Aluminium = registerItem("ingot_aluminium", new Item(new Item.Settings()));
+    public static final Item Ingot_Silicon = registerItem("ingot_silicon", new Item(new Item.Settings()));
     public static final Item Ingot_Scandium = registerItem("ingot_scandium", new Item(new Item.Settings()));
+
     public static final Item Sword_Scandium = registerItem("sword_scandium",
             new SwordItem(ModToolMaterials.Scandium, new Item.Settings()
                     .fireproof()
